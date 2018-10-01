@@ -12,8 +12,8 @@ This format can then be imported into Shopify via the [Transporter app](https://
 
 A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
 
-  1. [[Install the gem|Installation]] on your machine.
-  2. [[Create a new project|New]] for the source store.
+  1. Follow the [Getting Started|Getting Started]] guide to install all the necessary requirements.
+  2. [[Create a new project|Creating a new project]] for the source store.
   3. Something something set up your configuration file something something.
   4. [[Export data|Export]] from your source store.
   5. [[Convert the exported data|Convert]] into a Shopify-formatted CSV file.
