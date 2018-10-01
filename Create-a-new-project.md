@@ -20,9 +20,15 @@ $ bundle install
 The above command must be executed before any custom pipeline stages can be created or run.
 
 ### Conversion Project Structure
-The `new` command creates the project folder with the following files:
+The `new` command creates the new project:
+```
+$  shopify_transporter new magento_project --platform=magento
+      create  magento_project/config.yml
+      create  magento_project/Gemfile
+      create  magento_project/lib/custom_pipeline_stages
+```
 #### Gemfile
-The `Gemfile` references the `shopify_transporter` gem. It also allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
+Includes the `shopify_transporter` gem. This allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
 #### Config.yml
 `config.yml` provides the configuration required for each pipeline stage in the conversion process. This file is specific to the third-party platform that you are converting to Shopify. 
 #### Custom Pipeline Stages
