@@ -35,7 +35,7 @@ Before filing an issue, please ensure that:
 When contributing to this repository, please first discuss the change you wish to make via issue,
 email, or any other method with the owners of this repository before making a change. 
 
-## Pull Request Process
+### Pull Request Process
 
 1. Ensure that all code you are adding is described by unit tests.
 2. Ensure the code in the pull request passes linting, and that all the unit tests pass.
