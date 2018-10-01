@@ -19,3 +19,14 @@ When filing an issue, please ensure that:
 - The issue does not contain any confidential or personally identifiable information
 - The issue is specifically regarding the `shopify_transporter` gem and not related to the Transporter App.
 
+## Basic usage
+
+*THESE SHOULD BE HYPERLINKS TO THE APPROPRIATE WIKI SUB-PAGES
+
+A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
+
+  1. Create a new project for that store
+  2. Set up the `config.yml` file
+  3. Use the `export` command to download data from the source store
+  4. Use the `convert` command to transform the exported data into a Shopify-formatted CSV file
+  5. Use the [Transporter app](https://help.shopify.com/manual/migrating-to-shopify/transporter-app) to import the Shopify-formatted CSV into a Shopify store
