@@ -47,6 +47,6 @@ object_types:
 For instance, if we had a Magento file containing products, we would use the `product_id` to associate many products that share a parent product through the record_key and map them to the Shopify equivalent, product variants.
 
 
-##### Pipeline stages
+#### Pipeline stages
 
 We convert a file through a series of steps called pipeline stages. These stages describe what to do to a row from the source file and what it should look like in the resulting file. Read more about pipeline stages here.
