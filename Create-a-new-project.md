@@ -23,7 +23,7 @@ The above command must be executed before any custom pipeline stages can be crea
 The `new` command creates the project folder with the following files:
 #### Gemfile
 The `Gemfile` references the `shopify_transporter` gem. It also allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
-#### config.yml
+#### Config.yml
 `config.yml` provides the configuration required for each pipeline stage in the conversion process. This file is specific to the third-party platform that you are converting to Shopify. 
-#### custom pipeline stages
+#### Custom Pipeline Stages
 This folder will hold additional custom pipeline stages you may define later.
