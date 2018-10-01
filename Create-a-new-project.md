@@ -20,7 +20,7 @@ $ bundle install
 The above command must be executed before any custom pipeline stages can be created or run.
 
 ### Conversion Project Structure
-The `new` command will create the project with the following files:
+The `new` command creates the project folder with the following files:
 #### Gemfile
  - This `Gemfile` references the `shopify_transporter` gem. 
  - It also allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
