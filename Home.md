@@ -32,6 +32,15 @@ Before filing an issue, please ensure that:
 
 ## Contributing
 
+When contributing to this repository, please first discuss the change you wish to make via issue,
+email, or any other method with the owners of this repository before making a change. 
+
+## Pull Request Process
+
+1. Ensure that all code you are adding is described by unit tests.
+2. Ensure the code in the pull request passes linting, and that all the unit tests pass.
+3. Request reviews from at least two of the [owners of the repository](https://github.com/Shopify/shopify_transporter/graphs/contributors).
+
 ### Running unit tests
 
 Our test suite is written using [RSpec](http://rspec.info/). To run all the tests:
