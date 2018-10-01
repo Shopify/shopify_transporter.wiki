@@ -29,7 +29,7 @@ export_configuration:
     host: 123.456.88.99
     port: 3306
     user: root
-    password: “”
+    password: ''
     database: magento_database_name
 ```
 
