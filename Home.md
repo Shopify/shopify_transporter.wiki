@@ -21,7 +21,7 @@ When filing an issue, please ensure that:
 
 ## Basic usage
 
-*THESE SHOULD BE HYPERLINKS TO THE APPROPRIATE WIKI SUB-PAGES
+*THESE SHOULD BE HYPERLINKS TO THE APPROPRIATE WIKI SUB-PAGES*
 
 A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
 
