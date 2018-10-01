@@ -14,8 +14,8 @@ Here's how you can get started migrating a store from a third-party platform ont
 
   1. Follow the [[Getting started|Getting started]] guide to install the necessary requirements.
   2. [[Create a new project|Create a new project]] for the source store.
-  3. [[Export data|Export]] from your source store.
-  4. [[Convert the exported data|Convert]] into a Shopify-formatted CSV file.
+  3. [[Export data|Export data]] from your source store.
+  4. [[Convert the exported data|Convert data]] into a Shopify-formatted CSV file.
   5. Use the [Transporter app](https://help.shopify.com/manual/migrating-to-shopify/transporter-app) to import the Shopify-formatted CSV file into a Shopify store
 
 ## Submitting Issues
