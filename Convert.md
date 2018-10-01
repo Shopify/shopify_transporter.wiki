@@ -34,7 +34,7 @@ object_types:
 
 When you run `shopify_transporter` with the `convert` command, the input files you got from exporting from your platform are read one-by-one, in order.  Each object in the input file must have a `record_key` value. Rows that have the same `record_key` value are considered to be part of the same object. In our example above, customers are unique and so the `record_key` is not used to group related records together and is used to discern a single, unique customer from another.
 
-For the example of a record that _does_ run on more than one row (products and orders), the `record_key` is important.
+In the case of a record that _does_ run on more than one row (products and orders), the `record_key` is important.
 
 ```
 platform_type: Magento
