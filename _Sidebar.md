@@ -1,3 +1,5 @@
+[[Home|Home]]
+
 [[Getting started|Getting started]]
 
 [[Creating a new project|Creating a new project]]
