@@ -42,12 +42,20 @@ bundle exec rspec
 
 ### Running the linter
 
-It's important that all of the code introduced passes linting. To run it manually:
-`bundle exec rake rubocop`
-To automatically resolve any basic linting issues:
-`bundle exec rake rubocop:autocorrect`
+It's important that our entire codebase satisfies our linting rules. To run the linter manually:
+
+```
+bundle exec rake rubocop
+```
+
+To automatically resolve any basic linting issues, you can run:
+
+```
+bundle exec rake rubocop:autocorrect
+```
 
 ### Building and installing locally
+
 To build locally run the following command:
 
 ```
