@@ -44,4 +44,4 @@ object_types:
    ...
 ```
 
-For the example of converting a Magento file of products, we use the `product_id` to associate many products that share a parent product through the record_key and map them to the Shopify equivalent, product variants.
+For instance, if we had a Magento file of products, we use the `product_id` to associate many products that share a parent product through the record_key and map them to the Shopify equivalent, product variants.
