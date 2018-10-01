@@ -7,7 +7,7 @@
 - While not officially supported, the gem may work on other operating systems provided they meet the above requirements.
 
 ### Installing 
-`shopify_transporter` is published using [RubyGems](https://libraries.io/rubygems/shopify_transporter). Run the following command to install the `shopify_transporter` gem:
+`shopify_transporter` is published using [RubyGems](https://libraries.io/rubygems/shopify_transporter). Install it using `gem install`:
 
 ```
 $ gem install shopify_transporter
