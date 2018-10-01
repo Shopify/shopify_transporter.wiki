@@ -10,7 +10,7 @@ This format can then be imported into Shopify via the [Transporter app](https://
 
 ## Basic usage
 
-A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
+Here's how you can get started migrating a store from a third-party platform onto Shopify using the Transporter suite of tools.
 
   1. Follow the [[Getting Started|Getting Started]] guide to install all the necessary requirements.
   2. [[Create a new project|Creating a new project]] for the source store.
