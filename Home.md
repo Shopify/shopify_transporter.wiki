@@ -27,5 +27,5 @@ A typical approach for migrating a store from a third-party platform onto Shopif
   2. [[Create a new project|New]] for the source store.
   3. Something something set up your configuration file something something.
   4. [[Export data|Export]] from your source store.
-  5. [[Convert the exported data into a Shopify-formatted CSV file|Convert]].
+  5. [[Convert the exported data|Convert]] into a Shopify-formatted CSV file.
   6. Use the [Transporter app](https://help.shopify.com/manual/migrating-to-shopify/transporter-app) to import the Shopify-formatted CSV file into a Shopify store
