@@ -1,6 +1,4 @@
-It's the best practice to keep one conversion project for each store that you want to migrate to Shopify. 
-
-Please see the following instructions on how to create one.
+It's the best practice to keep one conversion project for each store that you want to migrate to Shopify. Please see the following instructions on how to create one.
 
 ### Instructions
 - To start with a new conversion project, please use the `new` sub-command:
