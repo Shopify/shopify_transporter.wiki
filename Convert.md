@@ -1,3 +1,5 @@
+## The Basics
+
 Run `shopify_transporter` and use the `convert` command to convert your objects from the
 third-party platform to the Shopify format. For example, the following command converts a
 JSON file that contains customers (*magento_customers.json*) from Magento to Shopify:
@@ -15,3 +17,31 @@ To convert multiple files to Shopify’s format, separate the file names with a 
 ```
 shopify_transporter convert --config=config.yml --object=customer magento_customers_1.json magento_customers_2.json ...
 ```
+
+#### Record key
+
+The `config.yml` file allows you to define the object type to convert. An object type needs a `record_key`,
+whose value must be unique among the other records in the file. For example, the default `record_key` for
+customers is the customer's email address.
+
+```
+platform_type: Magento
+object_types:
+ customer:
+   record_key: email
+   ...
+```
+
+When you run `shopify_transporter` with the `convert` command, the input files you got from exporting from your platform are read one-by-one, in order.  Each object in the input file must have a `record_key` value. Rows that have the same `record_key` value are considered to be part of the same object. In our example above, customers are unique and so the `record_key` is not used to group related records together and is used to discern a single, unique customer from another.
+
+For the example of a record that _does_ run on more than one row (products and orders), the `record_key` is important.
+
+```
+platform_type: Magento
+object_types:
+ product:
+   record_key: product_id
+   ...
+```
+
+For the example of converting a Magento file of products, we use the `product_id` to associate many products that share a parent product through the record_key and map them to the Shopify equivalent, product variants.
