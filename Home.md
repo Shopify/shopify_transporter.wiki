@@ -29,3 +29,7 @@ Before filing an issue, please ensure that:
 - The issue is not already covered in another open issue
 - The issue does not contain any confidential or personally identifiable information
 - The issue is specifically regarding the `shopify_transporter` gem and not related to the Transporter App.
+
+## Contributing
+
+If you'd love to see a particular feature as part of `shopify_transporter`, submit a pull request adding that feature! Please read our [[contribution guidelines|Contribution]] before submitting a pull request.
