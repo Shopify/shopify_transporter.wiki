@@ -1,10 +1,19 @@
-Run `shopify_transporter export` in order to export data from your third-party platform. The following command executes the built-in Magento customer exporter:
+## The Basics
 
-```
-shopify_transporter export --object=customer > magento_customers.json
-```
+Run `shopify_transporter export` in order to export data from your third-party platform.
 
-In this example, the exported customer objects are saved to *magento_customers.json*.
+Currently, Shopify Tranporter supports exporting the following datatypes from  the Magento 1.x platform:
+- Customers
+- Orders
+- Products
+
+This command takes in four parameters when executing it:
+1. **object:** The object you are trying to import: `customer`, `order`, or `product`.
+2. **first_id:** The first id for the range of objects you are trying to export.
+3. **last_id:** The last id for the range of objects you are trying to export.
+4. **batch_size:** The number of records that are retrieved from the source platform at one time. Use a smaller batch size if you are running into performance issues extracting your data.
+
+## Configuration
 
 In order to export data, API credentials must be provided in `config.yml`. For example, to use the built-in Magento exporters, you must enter the following fields:
 
@@ -16,9 +25,8 @@ export_configuration:
     api_key: your-soap-api-key
 ```
 
-#### Exporting products from Magento 1.x
+To export products, database credentials are also required in addition to the soap credentials. This is because it is not possible to extract complete product information using soap alone. Here is a sample of the config keys required to export products:
 
-To export full product data from Magento 1.x, Shopify Transporter requires a connection to the Magento database in addition to the SOAP API credentials. Here’s an example `config.yml` snippet for exporting products:
 ```
 export_configuration:
   soap:
@@ -28,14 +36,33 @@ export_configuration:
   database:
     host: 123.456.88.99
     port: 3306
-    user: root
-    password: ''
+    user: username
+    password: password
     database: magento_database_name
 ```
 
-The `export` command will open connections to the Magento database as well as the Magento SOAP API.
+## Sample Usage
 
-During the export process, data will be cached in a generated `cache/` directory. If the exported data seems out of date, you may need to wipe this folder.
+The following command exports customers with ids in the range of 0..10000 from Magento:
 
-Currently, we support the exporting of Customers, Orders, and Products.
+```
+shopify_transporter export --object=customer  --first_id=0 --last_id=10000 > magento_customers.json
+```
 
+The gem prints the exported objects to the shell. This output can be redirected using the `>` symbol. In this example, the exported customer objects are saved to a file called *magento_customers.json*.
+
+## Exporting products from Magento 1.x
+
+To export full product data from Magento 1.x, Shopify Transporter exports the following database tables and stores them in a `/cache/magento_db` folder in your project:
+* catalog_product_relation
+* catalog_product_super_attribute
+* catalog_product_super_attribute_label
+* eav_attribute_option_value
+
+If there are newer products, delete the `/cache/magento_db` folder to make the gem fetch these database tables again.
+
+An alternative to providing database credentials to the gem is to manually export these tables as csv files and place them in the `/cache/magento_db` folder with the same names as the tables:
+* `catalog_product_relation.csv`
+* `catalog_product_super_attribute.csv`
+* `catalog_product_super_attribute_label.csv`
+* `eav_attribute_option_value.csv`
