@@ -1,31 +1,30 @@
-It's convenient to create a new project for each store that you want to migrate to Shopify.
-To create it, use the `new` sub-command:
+It's the best practice to keep one conversion project for each store that you want to migrate to Shopify. 
+
+Please see the following instructions on how to create one.
+
+### Instructions
+- To start with a new conversion project, please use the `new` sub-command:
 
 ```
 $ shopify_transporter new example-magento-conversion --platform=magento
-     create  example_magento_migration/Gemfile
-     create  example_magento_migration/config.yml
-     create  example_magento_migration/lib/magento/custom_pipeline_stages
 ```
-
-The `new` sub-command creates a project folder with the following:
-
-* a `Gemfile` that references the `shopify_transporter` gem. This allows custom pipeline stages
-to refer to the base classes that are defined in the `shopify_transporter` gem.
-
-* a configuration file (`config.yml`) that provides the configuration required for each pipeline stage
-in the conversion process.
-
-* a folder to hold additional custom pipeline stages you may define later
-
-Switch to the project directory. For example:
-
+The above command will create a new project folder named `example-magento-conversion` in the current directory.
+- Now switch to the project folder by doing the following:
 ```
-cd example_magento_migration
+$ cd example_magento_migration
 ```
-
-As with any Ruby project, you need to run the following command before you create and run any custom pipeline stages:
-
+- Install all necessary gem dependencies:
 ```
 $ bundle install
 ```
+Please ensure the above command is executed before you attempt to create and run any custom pipeline stage.
+
+### Conversion Project Structure
+The `new` command will create the project with the following files:
+#### Gemfile
+ - This `Gemfile` references the `shopify_transporter` gem. 
+ - It also allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
+#### config.yml
+  -  `config.yml` provides the configuration required for each pipeline stage in the conversion process.
+#### custom_pipeline_stages
+  - This folder will hold additional custom pipeline stages you may define later.
