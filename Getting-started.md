@@ -1,19 +1,29 @@
-### Requirements:
-1. Ruby 2.4.0 or higher
-2. You are able to install Ruby gems. Please visit [the Bundler website](https://bundler.io/) to troubleshoot issues with installing gems.
+### Prerequisites
+- Ruby 2.4.0 or higher.
+- Ability to install Ruby gems. 
 
-We test and support the gem for MacOS environments. While not officially supported, the gem may work on other operating systems provided they meet the above requirements.
+### Environments
+- We test and support the gem for MacOS environments. 
+- While not officially supported, the gem may work on other operating systems provided they meet the above requirements.
 
-### Installing the Transporter tool gem from rubygems:
-
+### Installing 
+Run the following command to install the Shopify Transporter gem from Ruby gems:
 ```
 $ gem install shopify_transporter
 ```
-
-### Running
 After you install the gem, you should find the executable `shopify_transporter` available in your path:
-
 ```
 $ which shopify_transporter
 /usr/local/bin/shopify_transporter
 ```
+### Troubleshooting
+#### Failures regarding Ruby version?
+Check if the system has correct Ruby version by typing the following in your terminal:
+```
+$ ruby -v
+```
+If the system is using any version less than 2.4.0, please use [Chruby](https://github.com/postmodern/chruby) to update your Ruby version.
+
+#### Failures regarding gem installation?
+Please visit [the Bundler website](https://bundler.io/) to troubleshoot issues with installing gems.
+
