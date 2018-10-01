@@ -32,4 +32,6 @@ Before filing an issue, please ensure that:
 
 ## Contributing
 
-If you'd love to see a particular feature as part of `shopify_transporter`, submit a pull request adding that feature! Please read our [[contribution guidelines|Contributing]] before submitting a pull request.
+If you'd love to see a particular feature as part of `shopify_transporter`, submit a pull request adding that feature!
+
+Please read our [[contribution guidelines|Contributing]] before submitting a pull request.
