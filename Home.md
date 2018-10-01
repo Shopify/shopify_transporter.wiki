@@ -24,7 +24,7 @@ Here's how you can get started migrating a store from a third-party platform ont
 Please open an issue here if you encounter a specific bug with this library or if something is documented
 incorrectly.
 
-When filing an issue, please ensure that:
+Before filing an issue, please ensure that:
 
 - The issue is not already covered in another open issue
 - The issue does not contain any confidential or personally identifiable information
@@ -34,8 +34,11 @@ When filing an issue, please ensure that:
 
 ### Running unit tests
 
-We use rspec to run our test suite:
-`bundle exec rspec`
+Our test suite is written using [RSpec](http://rspec.info/). To run all the tests:
+
+```
+bundle exec rspec
+```
 
 ### Running the linter
 
