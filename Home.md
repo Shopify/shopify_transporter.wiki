@@ -29,3 +29,40 @@ When filing an issue, please ensure that:
 - The issue is not already covered in another open issue
 - The issue does not contain any confidential or personally identifiable information
 - The issue is specifically regarding the `shopify_transporter` gem and not related to the Transporter App.
+
+## Contributing
+
+### Running unit tests
+
+We use rspec to run our test suite:
+`bundle exec rspec`
+
+### Running the linter
+
+It's important that all of the code introduced passes linting. To run it manually:
+`bundle exec rake rubocop`
+To automatically resolve any basic linting issues:
+`bundle exec rake rubocop:autocorrect`
+
+### Building and installing locally
+To build locally run the following command:
+
+```
+$ bundle exec rake build
+
+shopify_transporter 1.0.0 built to pkg/shopify_transporter-1.0.0.gem.
+```
+
+Then, you can install the gem system-wide by running:
+
+```
+$ gem install pkg/shopify_transporter-1.0.0.gem
+
+Successfully installed shopify_transporter-1.0.0
+Parsing documentation for shopify_transporter-1.0.0
+Installing ri documentation for shopify_transporter-1.0.0
+Done installing documentation for shopify_transporter after 0 seconds
+1 gem installed
+```
+Your locally built gem is now installed system-wide.
+
