@@ -1,12 +1,14 @@
-It's the best practice to keep one conversion project for each store that you want to migrate to Shopify. Please see the following instructions on how to create one.
+It's good practice to keep one conversion project for each store that you want to migrate to Shopify. Here's how you can create one.
 
 ### Instructions
-- To start with a new conversion project, please use the `new` sub-command:
+- To create a new conversion project, use the `new` sub-command:
 
 ```
 $ shopify_transporter new example-magento-conversion --platform=magento
 ```
-The above command will create a new project folder named `example-magento-conversion` targeted for `magento` platform in the current directory.
+
+This will create a new project folder named `example-magento-conversion` targeted for the `magento` platform in the current directory.
+
 - Now switch to the project folder by doing the following:
 ```
 $ cd example_magento_migration
