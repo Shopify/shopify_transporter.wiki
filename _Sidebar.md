@@ -1,4 +1,4 @@
-## **Guide:**
+## **[[Guide|Home]]:**
 1. [[Getting started|Getting started]]
 2. [[Create a new project|Create a new project]]
 3. [[Extract data out of a source store|Export]]
