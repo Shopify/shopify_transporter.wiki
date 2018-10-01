@@ -1,5 +1,5 @@
 ### Prerequisites
-- Ruby 2.4.0 or higher.
+- Ruby v2.4.0 or higher.
 - Ability to install Ruby gems. 
 
 ### Environments
