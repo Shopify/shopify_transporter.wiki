@@ -3,8 +3,7 @@
 - Ability to install Ruby gems. 
 
 ### Environments
-- We test and support the gem for MacOS environments. 
-- While not officially supported, the gem may work on other operating systems provided they meet the above requirements.
+We test and support the gem for MacOS environments. While not officially supported, the gem may work on other operating systems provided they meet the above requirements.
 
 ### Installing 
 `shopify_transporter` is published using [RubyGems](https://libraries.io/rubygems/shopify_transporter). Install it using `gem install`:
