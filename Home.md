@@ -42,7 +42,7 @@ bundle exec rspec
 
 ### Running the linter
 
-It's important that our entire codebase satisfies our linting rules. To run the linter manually:
+We use [Rubocop](https://github.com/rubocop-hq/rubocop) to keep our code clean and consistent. It's important that our entire codebase satisfies our linting rules. To run the linter manually:
 
 ```
 bundle exec rake rubocop
