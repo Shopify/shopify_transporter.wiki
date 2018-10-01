@@ -8,17 +8,6 @@ This format can then be imported into Shopify via the [Transporter app](https://
 
 *Note: the Transporter app is available to Shopify Plus plans only.*
 
-## Submitting Issues
-
-Please open an issue here if you encounter a specific bug with this library or if something is documented
-incorrectly.
-
-When filing an issue, please ensure that:
-
-- The issue is not already covered in another open issue
-- The issue does not contain any confidential or personally identifiable information
-- The issue is specifically regarding the `shopify_transporter` gem and not related to the Transporter App.
-
 ## Basic usage
 
 A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
@@ -29,3 +18,14 @@ A typical approach for migrating a store from a third-party platform onto Shopif
   4. [[Export data|Export]] from your source store.
   5. [[Convert the exported data|Convert]] into a Shopify-formatted CSV file.
   6. Use the [Transporter app](https://help.shopify.com/manual/migrating-to-shopify/transporter-app) to import the Shopify-formatted CSV file into a Shopify store
+
+## Submitting Issues
+
+Please open an issue here if you encounter a specific bug with this library or if something is documented
+incorrectly.
+
+When filing an issue, please ensure that:
+
+- The issue is not already covered in another open issue
+- The issue does not contain any confidential or personally identifiable information
+- The issue is specifically regarding the `shopify_transporter` gem and not related to the Transporter App.
