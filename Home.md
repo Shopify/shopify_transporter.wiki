@@ -23,7 +23,7 @@ When filing an issue, please ensure that:
 
 A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
 
-  1. [[Install shopify_transporter|Installation]].
+  1. [[Install the gem|Installation]] on your machine.
   2. [[Create a new project|New]] for the source store.
   3. Something something set up your configuration file something something.
   4. [[Export data|Export]] from your source store.
