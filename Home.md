@@ -35,3 +35,6 @@ Before filing an issue, please ensure that:
 If you'd love to see a particular feature as part of `shopify_transporter`, submit a pull request adding that feature!
 
 Please read our [[contribution guidelines|Contributing]] before submitting a pull request.
+
+## License 
+`Shopify_transporter` project is listed under the MIT license, please see [LICENSE.md](https://github.com/Shopify/shopify_transporter/blob/master/LICENSE) for more details.
