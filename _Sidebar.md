@@ -1,6 +1,6 @@
-[[Installation|Installation]]
+[[Getting Started|Getting Started]]
 
-[[Create a new project|New]]
+[[Creating a new project|Creating a new project]]
 
 [[Extract data out of a source store|Export]]
 
