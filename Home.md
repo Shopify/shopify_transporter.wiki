@@ -21,17 +21,7 @@ When filing an issue, please ensure that:
 
 ## Basic usage
 
-*THESE SHOULD BE HYPERLINKS TO THE APPROPRIATE WIKI SUB-PAGES*
-
-[[Test Installation Hyperlink|Installation]]
-
 A typical approach for migrating a store from a third-party platform onto Shopify using the Transporter suite of tools might be:
-
-  1. Create a new project for that store
-  2. Set up the `config.yml` file
-  3. Use the `export` command to download data from the source store
-  4. Use the `convert` command to transform the exported data into a Shopify-formatted CSV file
-  5. Use the [Transporter app](https://help.shopify.com/manual/migrating-to-shopify/transporter-app) to import the Shopify-formatted CSV into a Shopify store
 
   1. [[Install `shopify_transporter`|Installation]].
   2. [[Create a new project|New]] for the source store.
