@@ -1,7 +1,7 @@
 It's good practice to keep one conversion project for each store that you want to migrate to Shopify. Here's how you can create one.
 
 ### Instructions
-- To create a new conversion project, use the `new` sub-command:
+To create a new conversion project, use the `new` sub-command:
 
 ```
 $ shopify_transporter new example-magento-conversion --platform=magento
@@ -9,15 +9,15 @@ $ shopify_transporter new example-magento-conversion --platform=magento
 
 This will create a new project folder named `example-magento-conversion` targeted for the `magento` platform in the current directory.
 
-- Now switch to the project folder by doing the following:
+Switch to the project folder:
 ```
 $ cd example_magento_migration
 ```
-- Install all necessary gem dependencies:
+Install all necessary gem dependencies:
 ```
 $ bundle install
 ```
-Please ensure the above command is executed before you attempt to create and run any custom pipeline stage.
+The above command must be executed before any custom pipeline stages can be created or run.
 
 ### Conversion Project Structure
 The `new` command will create the project with the following files:
