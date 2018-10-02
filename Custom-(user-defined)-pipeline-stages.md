@@ -1,4 +1,4 @@
-`shopify_transporter` processes the input, which is a list of third-party platform objects, through a series of pipeline stages. These stages, and the order in which they are to be processed, are defined in the `config.yml` file. 
+`shopify_transporter` `convert` processes the input, which is a list of third-party platform objects, through a series of pipeline stages. These stages, and the order in which they are to be processed, are defined in the `config.yml` file. 
 
 To add any custom conversion logic that you need, you can write custom pipeline stages.
 
