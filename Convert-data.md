@@ -1,6 +1,6 @@
 ## The Basics
 
-Run `shopify_transporter` and use the `convert` command to convert your objects from the
+Run `shopify_transporter` and use the `convert` command to convert your previously extracted object files from the
 third-party platform to the Shopify format. For example, the following command converts a
 JSON file that contains customers (*magento_customers.json*) from Magento to Shopify:
 
