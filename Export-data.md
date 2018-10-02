@@ -46,7 +46,7 @@ export_configuration:
 The following command exports customers with ids in the range of 0..10000 from Magento:
 
 ```
-shopify_transporter export --object=customer  --first_id=0 --last_id=10000 > magento_customers.json
+shopify_transporter export --object=customer --first_id=0 --last_id=10000 > magento_customers.json
 ```
 
 The gem prints the exported objects to the shell. This output can be redirected using the `>` symbol. In this example, the exported customer objects are saved to a file called *magento_customers.json*.
