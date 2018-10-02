@@ -66,4 +66,5 @@ An alternative to providing database credentials to the gem is to manually extra
 * `catalog_product_super_attribute.csv`
 * `catalog_product_super_attribute_label.csv`
 * `eav_attribute_option_value.csv`
+
 The names of the columns for these CSV files are expected to be the same as the names of the database table columns.
