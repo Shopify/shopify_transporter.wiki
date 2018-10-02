@@ -49,4 +49,10 @@ For instance, if we had a Magento file containing products, we would use the `pr
 
 #### Pipeline stages
 
-We convert a file through a series of steps called pipeline stages. These stages describe what to do to a row from the source file and what it should look like in the resulting file. Read more about pipeline stages [here](https://github.com/Shopify/shopify_transporter/wiki/Create-and-use-custom-pipeline-stages).
+We convert a file through a series of steps called pipeline stages. These stages describe how to map each object JSON object found in the input files provided to the `convert` command into a resulting Shopify object.
+
+The default pipeline stages that are applied by `convert` are listed in the `config.yml` file, and the source code for them is included as part of this gem.
+
+In addition to the pipeline stages provided out-of-the-box, *custom*, user-defined, pipeline stages can also be defined and applied to the conversion process.
+
+Read more about custom pipeline stages [here](https://github.com/Shopify/shopify_transporter/wiki/Create-and-use-custom-pipeline-stages).
