@@ -49,4 +49,4 @@ For instance, if we had a Magento file containing products, we would use the `pr
 
 #### Pipeline stages
 
-We convert a file through a series of steps called pipeline stages. These stages describe what to do to a row from the source file and what it should look like in the resulting file. Read more about pipeline stages here.
+We convert a file through a series of steps called pipeline stages. These stages describe what to do to a row from the source file and what it should look like in the resulting file. Read more about pipeline stages [here](https://github.com/Shopify/shopify_transporter/wiki/Create-and-use-custom-pipeline-stages).
