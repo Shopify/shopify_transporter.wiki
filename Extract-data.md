@@ -1,0 +1,68 @@
+## The Basics
+
+Run `shopify_transporter extract` in order to extract data from your third-party platform.
+
+Currently, Shopify Tranporter supports extracting the following datatypes from  the Magento 1.x platform:
+- Customers
+- Orders
+- Products
+
+This command takes in four parameters when executing it:
+1. **object:** The object you are trying to import: `customer`, `order`, or `product`.
+2. **first_id:** The first id for the range of objects you are trying to extract.
+3. **last_id:** The last id for the range of objects you are trying to extract.
+4. **batch_size:** The number of records that are retrieved from the source platform at one time. Use a smaller batch size if you are running into performance issues extracting your data.
+
+## Configuration
+
+In order to extract data, API credentials must be provided in `config.yml`. For example, to use the built-in Magento extractors, you must enter the following fields:
+
+```
+extract_configuration:
+  soap:
+    hostname: your-magento-host.com
+    username: your-soap-username
+    api_key: your-soap-api-key
+```
+
+To extract products, database credentials are also required in addition to the soap credentials. This is because it is not possible to extract complete product information using soap alone. Here is a sample of the config keys required to extract products:
+
+```
+extract_configuration:
+  soap:
+    hostname: your-magento-host.com
+    username: your-soap-username
+    api_key: your-soap-api-key
+  database:
+    host: 123.456.88.99
+    port: 3306
+    user: username
+    password: password
+    database: magento_database_name
+```
+
+## Sample Usage
+
+The following command extracts customers with ids in the range of 0..10000 from Magento:
+
+```
+shopify_transporter extract --object=customer --first_id=0 --last_id=10000 > magento_customers.json
+```
+
+The gem prints the extracted objects to the shell. This output can be redirected using the `>` symbol. In this example, the extracted customer objects are saved to a file called *magento_customers.json*.
+
+## extracting products from Magento 1.x
+
+To extract full product data from Magento 1.x, Shopify Transporter extracts the following database tables and stores them in a `/cache/magento_db` folder in your project:
+* catalog_product_relation
+* catalog_product_super_attribute
+* catalog_product_super_attribute_label
+* eav_attribute_option_value
+
+If there are newer products, delete the `/cache/magento_db` folder to make the gem fetch these database tables again.
+
+An alternative to providing database credentials to the gem is to manually extract these tables as csv files and place them in the `/cache/magento_db` folder with the same names as the tables:
+* `catalog_product_relation.csv`
+* `catalog_product_super_attribute.csv`
+* `catalog_product_super_attribute_label.csv`
+* `eav_attribute_option_value.csv`
