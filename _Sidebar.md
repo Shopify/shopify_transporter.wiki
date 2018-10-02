@@ -3,6 +3,6 @@
 2. [[Create a new project|Create a new project]]
 3. [[Extract data|Extract data]]
 4. [[Convert data|Convert data]]
-5. [[Create and use custom pipeline stages|Create and use custom pipeline stages]]
+5. [[Custom (user-defined) pipeline stages|Custom (user-defined) pipeline stages]]
 ---
 [[Contributing code to Shopify Transporter|Contributing]]
