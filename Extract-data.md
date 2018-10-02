@@ -61,8 +61,9 @@ To extract full product data from Magento 1.x, Shopify Transporter extracts the 
 
 If there are newer products, delete the `/cache/magento_db` folder to ensure they are fetched again.
 
-An alternative to providing database credentials to the gem is to manually extract these tables as csv files and place them in the `/cache/magento_db` folder with the same names as the tables:
+An alternative to providing database credentials to the gem is to manually extract these tables as CSV files and place them in the `/cache/magento_db` folder with the same names as the tables:
 * `catalog_product_relation.csv`
 * `catalog_product_super_attribute.csv`
 * `catalog_product_super_attribute_label.csv`
 * `eav_attribute_option_value.csv`
+The names of the columns for these CSV files are expected to be the same as the names of the database table columns.
