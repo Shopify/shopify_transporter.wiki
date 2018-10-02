@@ -2,7 +2,7 @@
 
 Run `shopify_transporter` and use the `convert` command to convert your previously extracted object files from the
 third-party platform format to the Shopify format. For example, the following command converts a
-JSON file that contains customers (*magento_customers.json*) from Magento to Shopify:
+JSON file (*magento_customers.json*) that contains customers information produced by the `extract` command to Shopify format:
 
 ```
 shopify_transporter convert --config=config.yml --object=customer magento_customers.json > shopify_customers.csv
