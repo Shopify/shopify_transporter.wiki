@@ -1,6 +1,6 @@
 `shopify_transporter` `convert` processes its input files, each of which contains an array of JSON objects extracted from the third-party platform, through a series of pipeline stages. These stages, and the order in which they are to be processed, are defined in the `config.yml` file. 
 
-To add any custom conversion logic that you need, you can write custom pipeline stages.
+Any custom conversion logic can be written in additional custom pipeline stages.
 
 ### Create custom pipeline stages
 To define your own custom pipeline stage, run the following command:
