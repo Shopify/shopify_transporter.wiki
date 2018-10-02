@@ -51,7 +51,7 @@ shopify_transporter extract --object=customer --first_id=0 --last_id=10000 > mag
 
 The command outputs the extracted objects to STDOUT, which can be redirected using the `>` symbol to save the output to a file. In this example, the extracted customer objects are saved to a file called *magento_customers.json*.
 
-## extracting products from Magento 1.x
+## Extracting products from Magento 1.x
 
 To extract full product data from Magento 1.x, Shopify Transporter extracts the following database tables and stores them in a `/cache/magento_db` folder in your project:
 * catalog_product_relation
