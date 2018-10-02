@@ -9,7 +9,7 @@ $ shopify_transporter generate YourCustomStageName --object customer
       create  lib/custom_pipeline_stages/your_custom_stage_name.rb
 Updated config.yml with the new pipeline stage
 ```
-The above command will generate a new file named `your_custom_stage_name.rb` belonging to the module `Customer`. The pipeline stage's `convert` method receives the row currently being processed, as well as the current state of the corresponding Shopify object being converted. The method's responsibility is to inject into the Shopify object the relevant attributes from the input row.  
+The above command will generate a new file named `your_custom_stage_name.rb`. The pipeline stage's `convert` method receives the row currently being processed, as well as the current state of the corresponding Shopify object being converted. The method's responsibility is to inject into the Shopify object the relevant attributes from the input row.  
 
 ### Use custom pipeline stages
 The newly-created pipeline stage is added to `config.yml` automatically by the `generate` sub-command. Please add all your customized conversion logic in the file created in the last step. By running the `convert` sub-command, the input will go through the chain of pipeline stages defined, including the customize stages users just added. 
