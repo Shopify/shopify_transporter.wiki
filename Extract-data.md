@@ -2,7 +2,7 @@
 
 Run `shopify_transporter extract` in order to extract data from your third-party platform.
 
-Currently, Shopify Tranporter supports extracting the following datatypes from  the Magento 1.x platform:
+Currently, Shopify Transporter supports extracting the following datatypes from  the Magento 1.x platform:
 - Customers
 - Orders
 - Products
