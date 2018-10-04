@@ -33,6 +33,6 @@ If the system is using any version lower than 2.4.0, use your Ruby version manag
 
 #### Failures regarding gem installation
 
-Please visit [the Bundler website](https://bundler.io/) to troubleshoot issues with installing gems.
+Visit [the Bundler website](https://bundler.io/) to troubleshoot issues with installing gems.
 
 
