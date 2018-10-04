@@ -16,4 +16,4 @@ The `convert` method receives a `Hash` representing the JSON object currently be
 The newly-created pipeline stage is automatically added to `config.yml` by the `generate` sub-command.
 
 ### Use custom pipeline stages
-Please add all your customized conversion logic in the file created in the last step. By running the `convert` sub-command, the input will go through the chain of pipeline stages defined, including the customize stages users just added. 
+Add all your customized conversion logic in the file created in the last step. When you run the `convert` sub-command, the input will be passed through each pipeline stage, including any custom pipeline stages listed in `config.yml`.
