@@ -4,10 +4,10 @@ It's good practice to keep one conversion project for each store that you want t
 To create a new conversion project, use the `new` sub-command:
 
 ```
-$ shopify_transporter new example-magento-conversion --platform=magento
+$ shopify_transporter new example_magento_migration --platform=magento
 ```
 
-This will create a new project folder named `example-magento-conversion` targeted for the `magento` platform in the current directory.
+This will create a new project folder named `example_magento_migration` targeted for the `magento` platform in the current directory.
 
 Switch to the project folder:
 ```
@@ -22,7 +22,7 @@ The above command must be executed before any custom pipeline stages can be crea
 ### Conversion Project Structure
 The `new` command creates the new project:
 ```
-$  shopify_transporter new magento_project --platform=magento
+$  shopify_transporter new example_magento_migration --platform=magento
       create  magento_project/config.yml
       create  magento_project/Gemfile
       create  magento_project/lib/custom_pipeline_stages
