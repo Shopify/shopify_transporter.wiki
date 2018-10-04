@@ -37,4 +37,4 @@ Please read our [[contribution guidelines|Contributing]] before submitting a pul
 
 ## License 
 
-`shopify_transporter` is listed under the MIT license. See [LICENSE.md](https://github.com/Shopify/shopify_transporter/blob/master/LICENSE) for more details.
+`shopify_transporter` is listed under the MIT license. See [LICENSE.md](https://github.com/Shopify/shopify_transporter/blob/master/LICENSE) for details.
