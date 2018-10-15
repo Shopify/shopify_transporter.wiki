@@ -15,7 +15,6 @@ This command has three required parameters:
 There are also two optional parameters:
 
 4. **batch_size:** The number of records that are retrieved from the source platform at one time. Use a smaller batch size if you are running into performance issues extracting your data. Defaults to 1000.
-
 5. **config:** The configuration file to be used. Defaults to `config.yml`.
 
 ## Configuration
