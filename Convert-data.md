@@ -12,7 +12,7 @@ There is also one optional parameter:
 
 ## Sample Usage
 
-For example, the following command converts a
+The following command converts a
 JSON file (*magento_customers.json*) (that contains customer information produced by the `extract` command) to the equivalent Shopify format, applying the default mapping rules. (See [pipeline stages](https://github.com/Shopify/shopify_transporter/wiki/Custom-%28user-defined%29-pipeline-stages) for more details.)
 
 ```
