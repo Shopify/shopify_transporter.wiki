@@ -1,10 +1,15 @@
 ## The Basics
 
-Run `shopify_transporter` and use the `convert` command to convert your previously extracted object files from the
-third-party platform format to the Shopify format.
+Run `shopify_transporter` and use the `convert` command to convert your previously extracted object files from the third-party platform format to the Shopify format.
+
+This command has one required parameter:
+1. **object:** The object you are trying to convert: `customer`, `order`, or `product`.
+
+There is also one optional parameter:
+2. **config:** The configuration file to be used. Defaults to `config.yml`.
 
 For example, the following command converts a
-JSON file (*magento_customers.json*) that contains customers information produced by the `extract` command, to the equivalent Shopify format, applying the default mapping rules. (See [pipeline stages](https://github.com/Shopify/shopify_transporter/wiki/Custom-%28user-defined%29-pipeline-stages) for more details.)
+JSON file (*magento_customers.json*) (that contains customer information produced by the `extract` command) to the equivalent Shopify format, applying the default mapping rules. (See [pipeline stages](https://github.com/Shopify/shopify_transporter/wiki/Custom-%28user-defined%29-pipeline-stages) for more details.)
 
 ```
 shopify_transporter convert --object=customer magento_customers.json > shopify_customers.csv
