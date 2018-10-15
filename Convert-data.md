@@ -3,9 +3,11 @@
 Run `shopify_transporter` and use the `convert` command to convert your previously extracted object files from the third-party platform format to the Shopify format.
 
 This command has one required parameter:
+
 1. **object:** The object you are trying to convert: `customer`, `order`, or `product`.
 
 There is also one optional parameter:
+
 2. **config:** The configuration file to be used. Defaults to `config.yml`.
 
 For example, the following command converts a
