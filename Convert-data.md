@@ -12,14 +12,12 @@ shopify_transporter convert --object=customer magento_customers.json > shopify_c
 
 In this example, the converted customer objects are saved to *shopify_customers.csv*. If errors occur during the conversion, they will appear in your terminal.
 
-Note that there is an optional `--config` argument, which can be used to specify a configuration file. By default, it reads from `config.yml`.
-
 #### Convert multiple files
 
 To convert multiple files to Shopify’s format, separate the file names with a space:
 
 ```
-shopify_transporter convert --config=config.yml --object=customer magento_customers_1.json magento_customers_2.json ...
+shopify_transporter convert --object=customer magento_customers_1.json magento_customers_2.json ...
 ```
 
 #### Record key
