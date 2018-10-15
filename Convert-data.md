@@ -7,10 +7,12 @@ For example, the following command converts a
 JSON file (*magento_customers.json*) that contains customers information produced by the `extract` command, to the equivalent Shopify format, applying the default mapping rules. (See [pipeline stages](https://github.com/Shopify/shopify_transporter/wiki/Custom-%28user-defined%29-pipeline-stages) for more details.)
 
 ```
-shopify_transporter convert --config=config.yml --object=customer magento_customers.json > shopify_customers.csv
+shopify_transporter convert --object=customer magento_customers.json > shopify_customers.csv
 ```
 
 In this example, the converted customer objects are saved to *shopify_customers.csv*. If errors occur during the conversion, they will appear in your terminal.
+
+Note that there is an optional `--config` argument, which can be used to specify a configuration file. By default, it reads from `config.yml`.
 
 #### Convert multiple files
 
