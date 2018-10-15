@@ -7,7 +7,7 @@ Currently, Shopify Transporter supports extracting the following datatypes from 
 - Orders
 - Products
 
-This command has three parameters when executing it:
+This command has three required parameters:
 1. **object:** The object you are trying to import: `customer`, `order`, or `product`.
 2. **first_id:** The first id for the range of objects you are trying to extract.
 3. **last_id:** The last id for the range of objects you are trying to extract.
