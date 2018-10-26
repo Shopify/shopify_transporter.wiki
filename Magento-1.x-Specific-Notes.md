@@ -1,0 +1,107 @@
+This page lists some oddities and potentially unexpected behavior that occurs in the extract or convert steps for Magento.
+
+## Orders
+
+### Combining line items for simple and configurable products
+Based on how Magento 1.9.x exports orders, the default conversions for orders assume that if a simple and configurable product exist with the same sku in the list of line items, these were intended to be the same line item. 
+
+Here is an example of such an extracted order:
+
+```js
+{
+    "increment_id": "100000052",
+    "store_id": "1",
+    "@xsi:type": "ns1:salesOrderListEntity",
+    "items": {
+      "result": {
+        "increment_id": "100000052",
+        "store_id": "1",
+        "created_at": "2013-03-28 19:58:37",
+        "updated_at": "2013-04-04 00:34:50",
+        "shipping_address": {
+        },
+        "billing_address": {
+        },
+        "items": {
+          "item": [
+          {
+              "item_id": "113",
+              "order_id": "43",
+              "quote_item_id": "630",
+              "created_at": "2013-03-28 19:58:37",
+              "updated_at": "2013-04-04 00:34:49",
+              "product_id": "374",
+              "product_type": "simple",
+              "product_options": "",
+              "weight": "1.0000",
+              "is_virtual": "0",
+              "sku": "abl004",
+              "name": "Houston Travel Wallet",
+              "free_shipping": "0",
+              "is_qty_decimal": "0",
+              "no_discount": "0",
+              "qty_canceled": "4.0000",
+              "qty_invoiced": "0.0000",
+              "qty_ordered": "4.0000",
+              "qty_refunded": "0.0000",
+              "qty_shipped": "0.0000",
+              "price": "210.0000",
+              "base_price": "210.0000",
+              "original_price": "210.0000",
+              "base_original_price": "210.0000",
+            },
+          {
+              "item_id": "114",
+              "order_id": "43",
+              "quote_item_id": "631",
+              "created_at": "2013-03-28 19:58:37",
+              "updated_at": "2013-04-04 00:34:49",
+              "product_id": "417",
+              "product_type": "configurable",
+              "product_options": "",
+              "weight": "1.0000",
+              "is_virtual": "0",
+              "sku": "wbk002",
+              "name": "NoLIta Cami",
+              "price": "120.0000",
+              "base_price": "120.0000",
+            },
+          {
+              "item_id": "115",
+              "order_id": "43",
+              "quote_item_id": "632",
+              "created_at": "2013-03-28 19:58:37",
+              "updated_at": "2013-04-04 00:34:49",
+              "product_id": "284",
+              "product_type": "simple",
+              "product_options": "",
+              "weight": "1.0000",
+              "is_virtual": "0",
+              "sku": "wbk002",
+              "name": "NoLIta Cami",
+              "free_shipping": "0",
+              "is_qty_decimal": "0",
+              "no_discount": "0",
+              "qty_canceled": "0.0000",
+              "qty_invoiced": "0.0000",
+              "qty_ordered": "1.0000",
+              "qty_refunded": "0.0000",
+              "qty_shipped": "0.0000",
+              "price": "0.0000",
+              "base_price": "0.0000",
+            }
+        ],
+          "@soap_enc:array_type": "ns1:salesOrderItemEntity[3]",
+          "@xsi:type": "ns1:salesOrderItemEntityArray"
+        },
+        "payment": {
+        },
+        "status_history": {
+        },
+        "@xsi:type": "ns1:salesOrderEntity"
+      }
+    }
+  }
+```
+
+In the case of this order, the customer purchased the simple product with sku "wbk002", but the line items also contain information about the configurable product for this item, and the information for these two line items is merged in the conversion step to provide an accurate representation of the line items when imported into Shopify.
