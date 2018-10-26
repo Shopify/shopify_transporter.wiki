@@ -5,7 +5,7 @@
 4. [[Convert data|Convert data]]
 5. [[Custom (user-defined) pipeline stages|Custom (user-defined) pipeline stages]]
 
-## Platform Specific Notes:**
+## Platform Specific Notes:
 [[Magento 1.x|Magento-1.x-Specific-Notes]]
 
 ---
