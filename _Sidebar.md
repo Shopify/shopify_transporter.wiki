@@ -4,5 +4,8 @@
 3. [[Extract data|Extract data]]
 4. [[Convert data|Convert data]]
 5. [[Custom (user-defined) pipeline stages|Custom (user-defined) pipeline stages]]
+
+## Platform Specific Notes:**
+[[Magento 1.x|Magento-1.x-Specific-Notes]]
 ---
 [[Contributing code to Shopify Transporter|Contributing]]
