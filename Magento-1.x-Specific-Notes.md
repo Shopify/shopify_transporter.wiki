@@ -118,5 +118,8 @@ In the case of this order, the customer purchased the simple product with sku "w
 ### Product Weight Units
 The product weight extracted from Magento does not have a weight unit linked to it when extracted. When these products are imported into Shopify, they will be imported using the default weight unit of your store.
 
-For an accurate import of product weight, set the weight unit on your Shopify store to the default weight unit in the Magento store you are extracting data from. You can set the default weight unit for your Shopify store from the **General Settings** section of your store under **Standards and formats**. You can change this back to the desired default weight unit after importing the products, and the imported weights will not be affected.
+For an accurate import of product weight, set the weight unit on your Shopify store to the default weight unit in the Magento store you are extracting data from. You can set the default weight unit for your Shopify store from the **General Settings** section of your store under **Standards and formats**. This is highlighted in the screenshot below. You can change this back to the desired default weight unit after importing the products, and the imported weights will not be affected.
+
+<img alt="Store Standard and Format Settings" src="https://user-images.githubusercontent.com/80290/48023845-e73a1280-e10c-11e8-9e51-fe12a3495289.png">
+
 
