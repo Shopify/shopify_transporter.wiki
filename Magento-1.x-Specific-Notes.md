@@ -1,4 +1,4 @@
-This page lists some oddities and potentially unexpected behavior that occurs in the extract or convert steps for Magento.
+This page lists some special notes and potentially unexpected behavior that occurs in the extract or convert steps for Magento.
 
 ## Orders
 
@@ -110,3 +110,13 @@ Here is an example of such an extracted order:
 ```
 
 In the case of this order, the customer purchased the simple product with sku "wbk002", but the line items also contain information about the configurable product for this item, and the information for these two line items is merged in the conversion step to provide an accurate representation of the line items when imported into Shopify.
+
+***
+
+## Products
+
+### Product Weight Units
+The product weight extracted from Magento does not have a weight unit linked to it when extracted. When these products are imported into Shopify, they will be imported using the default weight unit of your store.
+
+For an accurate import of product weight, set the weight unit on your Shopify store to the default weight unit in the Magento store you are extracting data from. You can set the default weight unit for your Shopify store from the **General Settings** section of your store under **Standards and formats**. You can change this back to the desired default weight unit after importing the products, and the imported weights will not be affected.
+
