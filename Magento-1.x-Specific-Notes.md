@@ -4,7 +4,7 @@ This page lists some special notes and potentially unexpected behavior that occu
 
 ### Finding Magento Order Ids to Extract
 There are two different attributes that Magento uses to identify orders - `increment_id` and `order_id`. `increment_id` is what is displayed in the admin, like "Order # 1000053", while `order_id` is used internally to specify an order. Shopify Transporter uses `order_id`, not `increment_id`. Make sure to use `order_id` when passing arguments to Shopify Transporter. You can find the `order_id` for orders using:
-- The url for a specific order (For example, in the url: `https://example.com/admin/sales_order/view/order_id/197/key/.../`, `97` is the id for this order.)
+- The url for a specific order (For example, in the url: `https://example.com/admin/sales_order/view/order_id/197/key/.../`, `197` is the id for this order.)
 - The Magento database (The `entity_id` column in the `sales_flat_order` table)
 
 ### Combining line items for simple and configurable products
