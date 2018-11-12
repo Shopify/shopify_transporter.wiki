@@ -19,6 +19,8 @@ There are also two optional parameters:
 
 ## Configuration
 
+** Note: Your Magento SOAP API must have WS-I compliance mode set to "No" for the extraction to work. **
+
 In order to extract data, API credentials must be provided in the configuration file. For example, to use the built-in Magento extractors, you must enter the following fields:
 
 ```
