@@ -1,4 +1,4 @@
-`shopify_transporter` `convert` processes its input files, each of which contains an array of JSON objects extracted from the third-party platform, through a series of pipeline stages. These stages, and the order in which they are to be processed, are defined in the `config.yml` file. 
+[The `convert` command](https://github.com/Shopify/shopify_transporter/wiki/Convert-data) processes its input files, each of which contains an array of JSON objects extracted from the third-party platform, through a series of pipeline stages. These stages, and the order in which they are to be processed, are defined in the `config.yml` file. 
 
 Any custom conversion logic can be written in additional custom pipeline stages.
 
