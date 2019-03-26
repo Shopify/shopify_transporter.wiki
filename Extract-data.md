@@ -19,7 +19,7 @@ There are also two optional parameters:
 
 ## Configuration
 
-First, **ensure your Magento SOAP API has WS-I compliance mode set to "No"**. Configure this by navigating in the Magento admin to **System -> Configuration -> Magento Core API -> WS-I Compliance**.
+First, if you are extracting data from Magento 1.x, **ensure your Magento SOAP API has WS-I compliance mode set to "No"**. Configure this by navigating in the Magento admin to **System -> Configuration -> Magento Core API -> WS-I Compliance**.
 
 Next, in order to extract data, API credentials must be provided in the configuration file. For example, to use the built-in Magento extractors, you must enter the following fields:
 
