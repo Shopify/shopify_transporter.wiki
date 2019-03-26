@@ -15,7 +15,7 @@ The `convert` method receives a `Hash` representing the JSON object currently be
 
 The newly-created pipeline stage is automatically added to `config.yml` by the `generate` sub-command.
 
-### Use custom pipeline stages
+### How to use custom pipeline stages, with an example
 Add all your customized conversion logic in the file created in the last step. When you run the `convert` sub-command, the input will be passed through each pipeline stage, including any custom pipeline stages listed in `config.yml`.
 
 Here's what your custom pipeline stage will look like when it's generated:
@@ -51,4 +51,33 @@ module CustomPipeline
 end
 ```
 
-You should 
+Suppose the reason we wanted this custom pipeline stage was to translate a field from Magento called `favorite_color` into Shopify somehow. However, Shopify's [Customer](https://help.shopify.com/en/api/reference/customers/customer) objects don't have a corresponding attribute that tracks the customer's favorite color. In cases like this, the recommended approach is to bring that data over as a [Metafield](https://help.shopify.com/en/api/reference/metafield).
+
+When [importing metafields on a customer via the Transporter App](https://help.shopify.com/en/manual/migrating-to-shopify/transporter-app/csv-customers), there are four required fields:
+
+- `metafield_namespace`
+- `metafield_key`
+- `metafield_value`
+- `metafield_value_type`
+
+We should read the `favorite_color` attribute from the Magento input and populate the four `metafield_` keys on the Shopify record.
+
+```
+module CustomPipeline
+  module Customer
+    class YourCustomStageName < ShopifyTransporter::Pipeline::Stage
+      def convert(input, record)
+        record['metafield_namespace'] = 'converted_fields_from_magento'
+        record['metafield_key'] = 'favorite_color'
+        record['metafield_value'] = input['favorite_color']
+        record['metafield_value_type'] = 'string'
+      end
+    end
+  end
+end
+```
+
+This will create a metafield called `favorite_color` in the `converted_fields_from_magento` namespace. The value of that metafield will be taken from the Magento input object. The metafield value type should be set to one of: `string`, `integer`, or `json_string`.
+
+This pipeline stage will then automatically do its conversion as part of the [`convert` command](https://github.com/Shopify/shopify_transporter/wiki/Convert-data). It also passes the newly modified record to the next custom pipeline stage if there are multiple, so your custom pipeline stages can build on each other to create complex behaviour.  
+
