@@ -23,7 +23,7 @@ First, if you are extracting data from Magento 1.x, **ensure your Magento SOAP A
 
 Next, in order to extract data, API credentials must be provided in the configuration file. For example, to use the built-in Magento extractors, you must enter the following fields:
 
-```
+```yaml
 extract_configuration:
   soap:
     hostname: your-magento-host.com
