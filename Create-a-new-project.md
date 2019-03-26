@@ -30,6 +30,8 @@ $  shopify_transporter new example_magento_migration --platform=magento
 #### Gemfile
 Includes the `shopify_transporter` gem. This allows custom pipeline stages to refer to the base classes that are defined in the `shopify_transporter` gem.
 #### Config.yml
-`config.yml` provides the configuration required for each pipeline stage in the conversion process. This file is specific to the third-party platform that you are converting to Shopify. For example, the `config.yml` file generated for a Magento 1.x conversion project will look something like [this](https://github.com/Shopify/shopify_transporter/blob/master/lib/templates/magento/config.tt).
+`config.yml` provides the configuration required for each pipeline stage in the conversion process. This file is specific to the third-party platform that you are converting to Shopify.
+
+For example, the `config.yml` file generated for a Magento 1.x conversion project will look something like [this](https://github.com/Shopify/shopify_transporter/blob/master/lib/templates/magento/config.tt).
 #### Custom Pipeline Stages
 This folder will hold additional custom pipeline stages you may define later.
