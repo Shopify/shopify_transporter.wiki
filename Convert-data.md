@@ -35,7 +35,7 @@ The `config.yml` file allows you to define the object type to convert. An object
 whose value must be unique among the other records in the file. For example, the default `record_key` for
 customers is the customer's email address.
 
-```
+```yaml
 platform_type: Magento
 object_types:
  customer:
@@ -47,7 +47,7 @@ When you run `shopify_transporter` with the `convert` command, the input files y
 
 In the case of a record that _does_ run on more than one row (products and orders), the `record_key` is important.
 
-```
+```yaml
 platform_type: Magento
 object_types:
  product:
