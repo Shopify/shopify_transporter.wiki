@@ -33,7 +33,7 @@ extract_configuration:
 
 To extract products, database credentials are also required in addition to the SOAP credentials. This is because it is not possible to extract complete product information using SOAP alone. Here is a sample of the keys required to extract products:
 
-```
+```yaml
 extract_configuration:
   soap:
     hostname: your-magento-host.com
