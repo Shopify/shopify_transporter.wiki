@@ -20,7 +20,7 @@ Add all your customized conversion logic in the file created in the last step. W
 
 Here's what your custom pipeline stage will look like when it's generated:
 
-```
+```ruby
 module CustomPipeline
   module Customer
     class YourCustomStageName < ShopifyTransporter::Pipeline::Stage
@@ -62,7 +62,7 @@ When [importing metafields on a customer via the Transporter App](https://help.s
 
 We should read the `favorite_color` attribute from the Magento input and populate the four `metafield_` keys on the Shopify record.
 
-```
+```ruby
 module CustomPipeline
   module Customer
     class YourCustomStageName < ShopifyTransporter::Pipeline::Stage
